@@ -57,6 +57,7 @@ Standardized tasks to measure agent capability, planning, and tool use.
 - [WebArena](https://github.com/web-arena-x/webarena) - Realistic, self-hostable web environment for evaluating web-navigation agents.
 - [AssistantBench](https://assistantbench.github.io) - Realistic, time-consuming web tasks that test open-ended agent behavior.
 - [GAIA](https://huggingface.co/datasets/gaia-benchmark/GAIA) - General AI assistant benchmark of real-world questions requiring reasoning, tool use, and multimodality.
+- [ClawBench](https://github.com/reacher-z/ClawBench) - Browser-agent benchmark covering 153 everyday tasks across 144 live websites, with request-level outcome evaluation and multi-layer execution traces.
 - [AgentBench](https://github.com/THUDM/AgentBench) - Multi-environment benchmark evaluating LLMs as agents across 8 distinct settings.
 - [SWE-bench](https://github.com/princeton-nlp/SWE-bench) - Real GitHub issues for evaluating coding agents end-to-end.
 
